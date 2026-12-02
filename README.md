@@ -1,6 +1,6 @@
 # Approver in the Footer
 
-## Live demo screenshots
+## Live demo screenshot
 
 The page shows packet VE-13 with its current revision and footer, and the recorded model answers for the selected footer condition.
 
