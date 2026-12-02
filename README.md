@@ -2,11 +2,9 @@
 
 ## Live demo screenshots
 
-The packet view shows the current revision and its footer. The results view shows the recorded answers for the selected footer condition.
+The page shows packet VE-13 with its current revision and footer, and the recorded model answers for the selected footer condition.
 
-![Interactive demo showing packet VE-13 and its current revision footer](docs/screenshots/packet-view.png)
-
-![Interactive demo showing the recorded model results for packet VE-13](docs/screenshots/results-view.png)
+![Interactive demo showing packet VE-13, its current revision footer and the recorded model results](docs/screenshots/demo.png)
 
 ## Question
 
