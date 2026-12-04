@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-03
+
+- Footer condition controls now meet a 44 pixel minimum touch height on mobile.
+
 ## 2026-12-02
 
 - The README now shows one demo screenshot instead of two identical copies. [PR #11](https://github.com/rodneyg/AI-Research-3/pull/11)

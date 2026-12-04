@@ -35,7 +35,7 @@ h2 { font-size: clamp(27px, 3.5vw, 42px); line-height: 1.1; letter-spacing: -.02
 .lab { background: var(--card); border: 1px solid var(--rule); border-radius: 18px; }
 .lab-heading { display: flex; justify-content: space-between; align-items: center; gap: 15px; padding: 25px 28px 23px; border-bottom: 1px solid var(--rule); }
 .switcher { display: flex; gap: 3px; width: max-content; background: #e9ece2; padding: 4px; border-radius: 10px; }
-.switcher button { cursor: pointer; padding: 9px 14px; border-radius: 7px; font-size: 14px; font-weight: 650; white-space: nowrap; }
+.switcher button { cursor: pointer; min-height: 44px; padding: 9px 14px; border-radius: 7px; font-size: 14px; font-weight: 650; white-space: nowrap; }
 .switcher button[aria-pressed="true"] { background: var(--dark); color: white; }
 .lab-grid { display: grid; grid-template-columns: 1.7fr 1fr; }
 .packet { padding: 24px 28px 28px; }
