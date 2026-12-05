@@ -64,3 +64,15 @@ Recorded November 20, 2026, ET. **112 model calls, $0.00379780** at the standard
 - [Prior-work searches and decisions](PRIOR_WORK_SEARCH.md)
 - [Recorded summary](results/summary.json)
 - [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+
+## Status
+
+<!-- STATUS:START -->
+Pull requests follow the PR standard (rules/PR_STANDARD_RULE.md in agent-queue).
+<!-- STATUS:END -->
+
+## What's new
+
+<!-- WHATS-NEW:START -->
+- 2026-12-04 ci(pr-standard): adopt the shared PR standard and README blocks
+<!-- WHATS-NEW:END -->
